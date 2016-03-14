@@ -68,4 +68,4 @@ Wikitext:
 
 bc. **A new [[United Nations]] report on  [[South Sudan]] ... [http://www.newsweek.com/south-sudan-human-rights-violations-horrendous-un-435904 (''Newsweek''] [https://www.washingtonpost.com/world/africa/un-cites-horrendous-human-rights-situation-in-south-sudan/2016/03/11/d25f22ca-e76c-11e5-a9ce-681055c7a05f_story.html (AP via ''The Washington Post'')]
 
-The issue here is the unclosed parenthesis within the link @[http://www.newsweek.com/south... (''Newsweek'']@. Trbial doesn't catch it, and it doesn't even get written over to Textile.
+The issue here is the unclosed parenthesis within the first link @[http://www.newsweek.com/south... (''Newsweek'']@. Trbial therefore doesn't capture this first link correctly, and because of the way the regexp is written, everything between the parenthesis in the first link and the closing parenthesis of the second link is captured as text for the URL in the first link. As you can see, it's a mess when rendered.
