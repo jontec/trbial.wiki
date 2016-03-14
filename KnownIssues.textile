@@ -6,7 +6,9 @@ h2. Parsing & Display Issues
 
 h3. Bad/inconsistent wikitext
 
-The input wikitext is occasionally inconsistent in format, and it can be difficult to account for these irregularities in an efficient manner.
+The input wikitext is occasionally inconsistent in format, and it can be difficult to account for these irregularities in an efficient manner. The fix either to edit the upstream wikipages :) or implement code to allow manual modifications to the textile/markdown intermediary before sending the e-mail.
+
+h4. Bad headings
 
 Example:
 
@@ -23,3 +25,32 @@ bc. *Spillover of the [[Libyan Civil War (2014–present)|Libyan Civil War]]
 Headers for news items are assumed to contain ONLY a link (see the next heading on the Israeli-Palestinian conflict). It is difficult to devise a parsing scheme that would be able to differentiate between standard news items and these improperly formatted headings.
 
 As seen in other sections/categories, the single bullet "*" doesn't help as a determining factor because there are new items without headings (i.e. * [news item]).
+
+h4. Inconsistent categories
+
+Not worth posting the wikitext on this one. Sometimes editors of the Current Events portal aren't consistent in naming the category headings.
+
+Example:
+
+*Sport*
+
+* Newcastle United F.C. (NUFC) appoint Rafael Benítez as manager on a three-year deal after sacking Steve McClaren. "''The Telegraph''":http://www.telegraph.co.uk/football/2016/03/10/newcastle-sack-steve-mcclaren-rafael-benitez-to-replace-him/
+
+*Sports*
+
+* 2015–16 Ligue 1
+  ** Paris Saint-Germain win the title with eight games to spare, after a 9–0 win at Troyes. "BBC Sport":http://www.bbc.co.uk/sport/football/35749229
+
+h4. Textile & grunge before links
+
+This is an exception. It can probably be easily fixed. :ok_hand: 
+
+Example:
+
+* At least eight people have been shot and five killed in Wilkinsburg, Pennsylvania near the American city of Pittsburgh. '"Yahoo! 7 News":https://au.news.yahoo.com/a/31065681/at-least-4-dead-8-injured-in-pittsburgh-mass-shooting/
+
+Wikitext:
+
+bq. *At least eight people have been shot and five killed in [[Wilkinsburg, Pennsylvania]] near the American city of [[Pittsburgh]]. '[https://au.news.yahoo.com/a/31065681/at-least-4-dead-8-injured-in-pittsburgh-mass-shooting/ (Yahoo! 7 News)], [http://www.foxnews.com/us/2016/03/10/at-least-5-killed-in-shooting-outside-pittsburgh-police-searching-for-2-gunmen.html (Fox News)]
+
+The issue is the @'@ before the url in the wikitext. Textile choked on this URL definition because Trbial captures only the relevant @[https://... (title)]@ content, not characters before or after.
