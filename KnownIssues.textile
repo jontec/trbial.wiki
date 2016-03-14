@@ -51,6 +51,6 @@ Example:
 
 Wikitext:
 
-bq. *At least eight people have been shot and five killed in [[Wilkinsburg, Pennsylvania]] near the American city of [[Pittsburgh]]. '[https://au.news.yahoo.com/a/31065681/at-least-4-dead-8-injured-in-pittsburgh-mass-shooting/ (Yahoo! 7 News)], [http://www.foxnews.com/us/2016/03/10/at-least-5-killed-in-shooting-outside-pittsburgh-police-searching-for-2-gunmen.html (Fox News)]
+bc. *At least eight people have been shot and five killed in [[Wilkinsburg, Pennsylvania]] near the American city of [[Pittsburgh]]. '[https://au.news.yahoo.com/a/31065681/at-least-4-dead-8-injured-in-pittsburgh-mass-shooting/ (Yahoo! 7 News)], [http://www.foxnews.com/us/2016/03/10/at-least-5-killed-in-shooting-outside-pittsburgh-police-searching-for-2-gunmen.html (Fox News)]
 
 The issue is the @'@ before the url in the wikitext. Textile choked on this URL definition because Trbial captures only the relevant @[https://... (title)]@ content, not characters before or after.
