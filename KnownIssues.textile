@@ -54,3 +54,18 @@ Wikitext:
 bc. *At least eight people have been shot and five killed in [[Wilkinsburg, Pennsylvania]] near the American city of [[Pittsburgh]]. '[https://au.news.yahoo.com/a/31065681/at-least-4-dead-8-injured-in-pittsburgh-mass-shooting/ (Yahoo! 7 News)], [http://www.foxnews.com/us/2016/03/10/at-least-5-killed-in-shooting-outside-pittsburgh-police-searching-for-2-gunmen.html (Fox News)]
 
 The issue is the @'@ before the url in the wikitext. Textile choked on this URL definition because Trbial captures only the relevant @[https://... (title)]@ content, not characters before or after.
+
+h4. Incomplete Links
+
+May also be an easy fix.
+
+Example:
+
+* South Sudanese Civil War
+  ** A new United Nations report on South Sudan describes one of the most horrendous human rights situations in the world, in particular by Government forces, including use of rape as a widespread weapon of war and recommends the U.N. Security Council consider imposing a comprehensive arms embargo on South Sudan and referring the matter to the International Criminal Court. "''Newsweek''] [https://www.washingtonpost.com/world/africa/un-cites-horrendous-human-rights-situation-in-south-sudan/2016/03/11/d25f22ca-e76c-11e5-a9ce-681055c7a05f_story.html (AP via ''The Washington Post''":http://www.newsweek.com/south-sudan-human-rights-violations-horrendous-un-435904
+
+Wikitext:
+
+bc. **A new [[United Nations]] report on  [[South Sudan]] ... [http://www.newsweek.com/south-sudan-human-rights-violations-horrendous-un-435904 (''Newsweek''] [https://www.washingtonpost.com/world/africa/un-cites-horrendous-human-rights-situation-in-south-sudan/2016/03/11/d25f22ca-e76c-11e5-a9ce-681055c7a05f_story.html (AP via ''The Washington Post'')]
+
+The issue here is the unclosed parenthesis within the link @[http://www.newsweek.com/south... (''Newsweek'']@. Trbial doesn't catch it, and it doesn't even get written over to Textile.
