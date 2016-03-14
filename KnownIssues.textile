@@ -1,0 +1,23 @@
+h1. Known Issues
+
+This page lists a set of known parsing issues. These may be logged as formal issues eventually.
+
+h2. Parsing & Display Issues
+
+h3. Bad/inconsistent wikitext
+
+The input wikitext is occasionally inconsistent in format, and it can be difficult to account for these irregularities in an efficient manner.
+
+Example:
+
+* Spillover of the Libyan Civil War
+* Tunisia's army and security forces kill another five suspected terrorists in an operation near the Libyan border. "AFP via Yahoo! News":http://news.yahoo.com/five-terrorists-killed-security-operation-near-tunisia-libya-230124253.html;_ylt=AwrC0wzxXN9W3GsALVPQtDMD;_ylu=X3oDMTByOHZyb21tBGNvbG8DYmYxBHBvcwMxBHZ0aWQDBHNlYwNzcg--
+
+Source wikitext:
+
+bc. *Spillover of the [[Libyan Civil War (2014–present)|Libyan Civil War]]
+**[[Tunisia]]'s [[Tunisian Army|army]] and security forces kill another five suspected terrorists in an operation near the [[Libya]]n border. [http://news.yahoo.com/five-terrorists-killed-security-operation-near-tunisia-libya-230124253.html;_ylt=AwrC0wzxXN9W3GsALVPQtDMD;_ylu=X3oDMTByOHZyb21tBGNvbG8DYmYxBHBvcwMxBHZ0aWQDBHNlYwNzcg-- (AFP via Yahoo! News)]
+*[[Israeli–Palestinian conflict (2015–present)|Israeli–Palestinian conflict]]
+**Three terror attacks are reported that result in the deaths of four [[Palestinians]] and an American tourist with 12 Israelis wounded, including two [[Israel Police|Israeli policemen]],
+
+Headers for news items are assumed to contain ONLY a link. It is difficult to devise a parsing scheme that would be able to differentiate between standard news items and these improperly formatted headings.
