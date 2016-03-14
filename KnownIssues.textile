@@ -20,4 +20,6 @@ bc. *Spillover of the [[Libyan Civil War (2014–present)|Libyan Civil War]]
 *[[Israeli–Palestinian conflict (2015–present)|Israeli–Palestinian conflict]]
 **Three terror attacks are reported that result in the deaths of four [[Palestinians]] and an American tourist with 12 Israelis wounded, including two [[Israel Police|Israeli policemen]],
 
-Headers for news items are assumed to contain ONLY a link. It is difficult to devise a parsing scheme that would be able to differentiate between standard news items and these improperly formatted headings.
+Headers for news items are assumed to contain ONLY a link (see the next heading on the Israeli-Palestinian conflict). It is difficult to devise a parsing scheme that would be able to differentiate between standard news items and these improperly formatted headings.
+
+As seen in other sections/categories, the single bullet "*" doesn't help as a determining factor because there are new items without headings (i.e. * [news item]).
